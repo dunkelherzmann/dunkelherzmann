@@ -1,13 +1,14 @@
 # Building software without writing code
 
 I work in technical support. I've never been trained as a programmer, and I don't write code. Even so, since the start
-of November I've built five desktop apps, all public on GitHub. The goal is for every one of them to run on macOS,
+of November I've built six desktop apps, all public on GitHub. The goal is for every one of them to run on macOS,
 Linux and Windows:
 
 - **[Herb's Terminal](https://github.com/dunkelherzmann/herbs-terminal)**: a terminal for administrators, with a file explorer that follows your SSH session.
 - **[Herb's Download Manager](https://github.com/dunkelherzmann/herbs-download-manager)**: fetches a file over many connections and mirrors at once.
 - **[PTZ Control](https://github.com/dunkelherzmann/ptz-control)**: reads and sets pan, tilt and zoom on network cameras.
 - **[Herb's Contacts Optimizer](https://github.com/dunkelherzmann/herbs-contacts-optimizer)**: finds and merges duplicate contacts across address books.
+- **[Gallery Syncher](https://github.com/dunkelherzmann/gallery-syncher)**: moves photos and videos, with their dates, places and albums, between a folder, Immich, iCloud Photos, Google Photos and Google Drive.
 - **[Master Control](https://github.com/dunkelherzmann/master-control)**: lets AI coding agents see and drive a computer, and watch what an app does.
 
 AI coding agents write all the code. My job is the part around it.
