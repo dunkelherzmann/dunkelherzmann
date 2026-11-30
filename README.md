@@ -4,7 +4,7 @@ I work in technical support. I've never been trained as a programmer, and I don'
 of November I've built six desktop apps, all public on GitHub. The goal is for every one of them to run on macOS,
 Linux and Windows:
 
-- **[Herb's Terminal](https://github.com/dunkelherzmann/herbs-terminal)**: a terminal for administrators, with a file explorer that follows your SSH session.
+- **[Herb's Terminal](https://github.com/dunkelherzmann/herbs-terminal)**: a terminal for administrators, written in Rust and the same on macOS, Linux and Windows. Each tab has a file explorer that follows your SSH session.
 - **[Herb's Download Manager](https://github.com/dunkelherzmann/herbs-download-manager)**: fetches a file over many connections and mirrors at once.
 - **[PTZ Control](https://github.com/dunkelherzmann/ptz-control)**: reads and sets pan, tilt and zoom on network cameras.
 - **[Herb's Contacts Optimizer](https://github.com/dunkelherzmann/herbs-contacts-optimizer)**: finds and merges duplicate contacts across address books.
