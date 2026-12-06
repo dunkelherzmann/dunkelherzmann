@@ -1,15 +1,16 @@
 # Building software without writing code
 
 I work in technical support. I've never been trained as a programmer, and I don't write code. Even so, since the start
-of November I've built six desktop apps, all public on GitHub. The goal is for every one of them to run on macOS,
-Linux and Windows:
+of November I've built six desktop apps and started on Android, all public on GitHub. The goal is for every desktop
+app to run on macOS, Linux and Windows:
 
-- **[Herb's Terminal](https://github.com/dunkelherzmann/herbs-terminal)**: a terminal for administrators, written in Rust and the same on macOS, Linux and Windows. Each tab has a file explorer that follows your SSH session.
-- **[Herb's Download Manager](https://github.com/dunkelherzmann/herbs-download-manager)**: fetches a file over many connections and mirrors at once.
-- **[PTZ Control](https://github.com/dunkelherzmann/ptz-control)**: reads and sets pan, tilt and zoom on network cameras.
-- **[Herb's Contacts Optimizer](https://github.com/dunkelherzmann/herbs-contacts-optimizer)**: finds and merges duplicate contacts across address books.
-- **[Gallery Syncher](https://github.com/dunkelherzmann/gallery-syncher)**: moves photos and videos, with their dates, places and albums, between a folder, Immich, iCloud Photos, Google Photos and Google Drive.
+- **[Herb's Terminal](https://github.com/dunkelherzmann/herbs-terminal)**: a terminal for administrators, written in Rust and the same on macOS, Linux and Windows. Every tab pairs a shell with a file explorer that follows it over SSH.
+- **[Herb's Download Manager](https://github.com/dunkelherzmann/herbs-download-manager)**: fetches a file over many connections and mirrors at once, has a queue and a scheduler, joins HLS and DASH streams without re-encoding, and comes with a browser extension. An Android version shares its Rust core.
+- **[PTZ Control](https://github.com/dunkelherzmann/ptz-control)**: reads and sets pan, tilt and zoom on ONVIF and Axis cameras, directly or through an SSH host.
+- **[Herb's Contacts Optimizer](https://github.com/dunkelherzmann/herbs-contacts-optimizer)**: cleans up address books. It finds duplicates, merges and repairs contacts, adds country codes, and reads and writes vCard, CSV, Excel, LDIF, jCard and xCard.
+- **[Gallery Syncer](https://github.com/dunkelherzmann/gallery-syncer)**: moves photos and videos, with their dates, places and albums, between a folder, Immich, iCloud Photos, Google Photos and Google Drive.
 - **[Master Control](https://github.com/dunkelherzmann/master-control)**: lets AI coding agents see and drive a computer, and watch what an app does.
+- **[Herb's Remixer](https://github.com/dunkelherzmann/remixer)**: an Android app, in early work, that splits, identifies and tags music. It turns an album saved as one file, a vinyl side or a DJ mix into separate, tagged tracks.
 
 AI coding agents write all the code. My job is the part around it.
 
@@ -37,6 +38,11 @@ the agents land their own work once it passes, and new apps start on the Mac unt
   they test the real app rather than a mock-up.
 - **A learning loop** reads the agents' session logs. It finds repeated steps, failures and corrections, and turns
   them into scripts and rules, so the same mistake costs less the second time and isn't made a third.
+- **A Commander** coordinates crews of agent sessions working in parallel. Each session pulls the next piece of a
+  job from a work board, much like a download split into segments.
+- **Three fresh-eyed checks:** a Reviewer reads every change before it merges, an Adversary checks every "done"
+  claim, and a Designer judges the look before I see it.
+- **Heavy jobs wait their turn** on each machine. When a machine goes down, its work moves to the others.
 - **Hooks block** the few mistakes that matter most, such as pushing straight to the main branch.
 
 ## What I've learned
