@@ -4,13 +4,15 @@ I work in technical support. I've never been trained as a programmer, and I don'
 of November I've built six desktop apps and started on Android, all public on GitHub. The goal is for every desktop
 app to run on macOS, Linux and Windows:
 
-- **[Herb's Terminal](https://github.com/dunkelherzmann/herbs-terminal)**: a terminal for administrators, written in Rust and the same on macOS, Linux and Windows. Every tab pairs a shell with a file explorer that follows it over SSH.
-- **[Herb's Download Manager](https://github.com/dunkelherzmann/herbs-download-manager)**: fetches a file over many connections and mirrors at once, has a queue and a scheduler, joins HLS and DASH streams without re-encoding, and comes with a browser extension. An Android version shares its Rust core.
-- **[PTZ Control](https://github.com/dunkelherzmann/ptz-control)**: reads and sets pan, tilt and zoom on ONVIF and Axis cameras, directly or through an SSH host.
-- **[Herb's Contacts Optimizer](https://github.com/dunkelherzmann/herbs-contacts-optimizer)**: cleans up address books. It finds duplicates, merges and repairs contacts, adds country codes, and reads and writes vCard, CSV, Excel, LDIF, jCard and xCard.
-- **[Gallery Syncer](https://github.com/dunkelherzmann/gallery-syncer)**: moves photos and videos, with their dates, places and albums, between a folder, Immich, iCloud Photos, Google Photos and Google Drive.
-- **[Master Control](https://github.com/dunkelherzmann/master-control)**: lets AI coding agents see and drive a computer, and watch what an app does.
-- **[Herb's Remixer](https://github.com/dunkelherzmann/remixer)**: an Android app, in early work, that splits, identifies and tags music. It turns an album saved as one file, a vinyl side or a DJ mix into separate, tagged tracks.
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | What it's for | Status |
+|:-:|---|---|---|
+| <img src="https://raw.githubusercontent.com/dunkelherzmann/herbs-terminal/main/app/assets/icon-256.png" alt="" width="40" height="40"> | **[Herb's Terminal](https://github.com/dunkelherzmann/herbs-terminal)** | A terminal for administrators: every tab pairs a shell with a file explorer that follows it over SSH | [Available](https://github.com/dunkelherzmann/herbs-terminal/releases/latest) |
+| <img src="https://raw.githubusercontent.com/dunkelherzmann/herbs-download-manager/main/app/assets/icon-128.png" alt="" width="40" height="40"> | **[Herb's Download Manager](https://github.com/dunkelherzmann/herbs-download-manager)** | Downloads over many connections and mirrors, with an Android app | [Available](https://github.com/dunkelherzmann/herbs-download-manager/releases/latest) |
+| <img src="https://raw.githubusercontent.com/dunkelherzmann/ptz-control/main/linux/res/icons/128.png" alt="" width="40" height="40"> | **[PTZ Control](https://github.com/dunkelherzmann/ptz-control)** | Reads and sets pan, tilt and zoom on ONVIF and Axis cameras | [Available](https://github.com/dunkelherzmann/ptz-control/releases/latest) |
+| <img src="https://raw.githubusercontent.com/dunkelherzmann/herbs-contacts-optimizer/main/app/assets/icon-256.png" alt="" width="40" height="40"> | **[Herb's Contacts Optimizer](https://github.com/dunkelherzmann/herbs-contacts-optimizer)** | Cleans up address books: duplicates, merges, repairs and country codes | [Available](https://github.com/dunkelherzmann/herbs-contacts-optimizer/releases/latest) |
+| <img src="https://raw.githubusercontent.com/dunkelherzmann/gallery-syncer/main/app/assets/icon-256.png" alt="" width="40" height="40"> | **[Gallery Syncer](https://github.com/dunkelherzmann/gallery-syncer)** | Moves photos and videos, with their metadata, between a folder, Immich, iCloud Photos, Google Photos and Google Drive | [Available](https://github.com/dunkelherzmann/gallery-syncer/releases/latest) |
+| <img src="https://raw.githubusercontent.com/dunkelherzmann/master-control/main/app/assets/icon.png" alt="" width="40" height="40"> | **[Master Control](https://github.com/dunkelherzmann/master-control)** | Lets AI coding agents see and drive a computer, and watch what an app does | [Available](https://github.com/dunkelherzmann/master-control/releases/latest) |
+| <img src="https://raw.githubusercontent.com/dunkelherzmann/remixer/main/icon/preview/icon-192.png" alt="" width="40" height="40"> | **[Herb's Remixer](https://github.com/dunkelherzmann/remixer)** | Splits, identifies and tags music (Android) | Early&nbsp;work |
 
 AI coding agents write all the code. My job is the part around it.
 
