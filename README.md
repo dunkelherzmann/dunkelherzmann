@@ -13,6 +13,7 @@ app to run on macOS, Linux and Windows:
 | <img src="icons/gallery-syncer.png" alt="" width="40" height="40"> | **[Gallery Syncer](https://github.com/dunkelherzmann/gallery-syncer)** | Moves photos and videos, with their metadata, between a folder, Immich, iCloud Photos, Google Photos and Google Drive | [Available](https://github.com/dunkelherzmann/gallery-syncer/releases/latest) |
 | <img src="icons/master-control.png" alt="" width="40" height="40"> | **[Master Control](https://github.com/dunkelherzmann/master-control)** | Lets AI coding agents see and drive a computer, and watch what an app does | [Available](https://github.com/dunkelherzmann/master-control/releases/latest) |
 | <img src="icons/remixer.png" alt="" width="40" height="40"> | **[Herb's Remixer](https://github.com/dunkelherzmann/remixer)** | Splits, identifies and tags music (Android) | Early&nbsp;work |
+| <img src="icons/immich2.png" alt="" width="40" height="40"> | **[Immich²](https://github.com/dunkelherzmann/immich2)** | A clone of the Immich Android app that also syncs from the Immich server to the phone, which the official app can't do (Android) | Early&nbsp;work |
 
 AI coding agents write all the code. My job is the part around it.
 
