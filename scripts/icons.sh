@@ -19,4 +19,5 @@ herbs-contacts-optimizer app/assets/icon-256.png
 gallery-syncer app/assets/icon-256.png
 master-control app/assets/icon.png
 remixer icon/preview/icon-192.png
+immich2 mobile/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
 LIST
